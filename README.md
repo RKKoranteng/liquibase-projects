@@ -15,7 +15,7 @@ Liquibase Secure is a database change governance platform. If you don't know how
 - [any supported database](https://www.liquibase.com/supported-databases?category=advanced,contributed,foundational)
 
 ### Quickstart
-Requires the Liquibase and any supported database.
+Requires Liquibase and any supported database.
 
 1. Verify Liquibase has been installed and added to your system PATH: `liquibase --version`
 1. Clone this repo: `git clone https://github.com/RKKoranteng/liquibase-projects.git`
@@ -25,7 +25,7 @@ Requires the Liquibase and any supported database.
 
 ### What I've practiced
 
-- [x] Basic `update` and `status`
+- [ ] Basic `update` and `status`
 - [ ] Rollback with `rollback-count`
 - [ ] History output with `history`
 - [ ] Checksu validation error with `clear-checksums`
