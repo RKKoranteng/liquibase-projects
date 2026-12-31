@@ -1,6 +1,8 @@
 # Liquibase Projects
 
-My Liquibase projects. Feel free to copy or fork this stuff. It's unlikely I'll accept pull requests as it's just my playground.
+My Liquibase projects. 
+
+Feel free to copy or fork this stuff. It's unlikely I'll accept pull requests as it's just my playground.
 
 - [What is Liquibase?](#what-is-liquibase)
 - [Required Software](#required-software)
