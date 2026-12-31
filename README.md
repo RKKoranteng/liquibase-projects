@@ -8,7 +8,7 @@ My Liquibase projects. Feel free to copy or fork this stuff. It's unlikely I'll 
 - [What I've Practiced](#what-ive-practiced)
 
 ### What is Liquibase?
-Liquibase Secure is a database change governance platform. If you don't know how to use Liquibase, you might want to read the [Liquibase Documentation](https://docs.liquibase.com/)
+Liquibase is a database change governance platform. If you don't know how to use Liquibase, you might want to read the [Liquibase Documentation](https://docs.liquibase.com/)
 
 ### Required Software
 - [Liquibase](https://www.liquibase.com/download-community)
