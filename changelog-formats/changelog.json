@@ -1,0 +1,17 @@
+{
+  "databaseChangeLog": [
+    { "include": { "file": "../sample-schema/tables/customers.sql", "relativeToChangelogFile": true } },
+    { "include": { "file": "../sample-schema/tables/orders.sql", "relativeToChangelogFile": true } },
+
+    { "include": { "file": "../sample-schema/indexes/idx_orders_customer_id.sql", "relativeToChangelogFile": true } },
+    { "include": { "file": "../sample-schema/indexes/idx_orders_status_created_at.sql", "relativeToChangelogFile": true } },
+
+    { "include": { "file": "../sample-schema/views/customer_order_summary.sql", "relativeToChangelogFile": true } },
+
+    { "include": { "file": "../sample-schema/procedures/place_order.sql", "relativeToChangelogFile": true } },
+
+    { "include": { "file": "../sample-schema/triggers/set_updated_at.sql", "relativeToChangelogFile": true } },
+    { "include": { "file": "../sample-schema/triggers/trg_customers_updated_at.sql", "relativeToChangelogFile": true } },
+    { "include": { "file": "../sample-schema/triggers/trg_orders_updated_at.sql", "relativeToChangelogFile": true } }
+  ]
+}

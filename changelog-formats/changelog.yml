@@ -7,37 +7,37 @@
 databaseChangeLog:
   # tables
   - include:
-      file: tables/customers.sql
+      file: ../sample-schema/tables/customers.sql
       relativeToChangelogFile: true
   - include:
-      file: tables/orders.sql
+      file: ../sample-schema/tables/orders.sql
       relativeToChangelogFile: true
 
   # indexes
   - include:
-      file: indexes/idx_orders_customer_id.sql
+      file: ../sample-schema/indexes/idx_orders_customer_id.sql
       relativeToChangelogFile: true
   - include:
-      file: indexes/idx_orders_status_created_at.sql
+      file: ../sample-schema/indexes/idx_orders_status_created_at.sql
       relativeToChangelogFile: true
 
   # views
   - include:
-      file: views/customer_order_summary.sql
+      file: ../sample-schema/views/customer_order_summary.sql
       relativeToChangelogFile: true
 
   # procedures
   - include:
-      file: procedures/place_order.sql
+      file: ../sample-schema/procedures/place_order.sql
       relativeToChangelogFile: true
 
   # triggers
   - include:
-      file: triggers/set_updated_at.sql
+      file: ../sample-schema/triggers/set_updated_at.sql
       relativeToChangelogFile: true
   - include:
-      file: triggers/trg_customers_updated_at.sql
+      file: ../sample-schema/triggers/trg_customers_updated_at.sql
       relativeToChangelogFile: true
   - include:
-      file: triggers/trg_orders_updated_at.sql
+      file: ../sample-schema/triggers/trg_orders_updated_at.sql
       relativeToChangelogFile: true

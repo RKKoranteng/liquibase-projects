@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Schema changelog: applies the listed files to the application database, top to bottom.
+
+  Only files listed here run. To add a change, create the file and add an include below it,
+  keeping dependency order (sequences, tables, indexes, views, procedures, triggers).
+  Liquibase records every applied changeset in DATABASECHANGELOG and skips it on later runs,
+  so already-applied files stay in this list.
+-->
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <!-- tables -->
+    <include file="../sample-schema/tables/customers.sql" relativeToChangelogFile="true"/>
+    <include file="../sample-schema/tables/orders.sql" relativeToChangelogFile="true"/>
+
+    <!-- indexes -->
+    <include file="../sample-schema/indexes/idx_orders_customer_id.sql" relativeToChangelogFile="true"/>
+    <include file="../sample-schema/indexes/idx_orders_status_created_at.sql" relativeToChangelogFile="true"/>
+
+    <!-- views -->
+    <include file="../sample-schema/views/customer_order_summary.sql" relativeToChangelogFile="true"/>
+
+    <!-- procedures -->
+    <include file="../sample-schema/procedures/place_order.sql" relativeToChangelogFile="true"/>
+
+    <!-- triggers -->
+    <include file="../sample-schema/triggers/set_updated_at.sql" relativeToChangelogFile="true"/>
+    <include file="../sample-schema/triggers/trg_customers_updated_at.sql" relativeToChangelogFile="true"/>
+    <include file="../sample-schema/triggers/trg_orders_updated_at.sql" relativeToChangelogFile="true"/>
+
+</databaseChangeLog>
